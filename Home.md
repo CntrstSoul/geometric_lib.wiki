@@ -1,1 +1,2 @@
-Welcome to the geometric_lib wiki!
+# Это домашняя страница Wiki.
+Здесь общая инфа по постановкам
